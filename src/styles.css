@@ -141,13 +141,13 @@ img:not(.brand-logo):hover,.story-image:hover img,.about-feature-image:hover img
 }
 .page-hero{background-color:var(--paper);background-image:linear-gradient(90deg,rgba(238,236,225,.92) 0%,rgba(238,236,225,.88) 54%,rgba(238,236,225,.46) 100%),url("./assets/banner.png");background-size:cover;background-position:center}
 @media(max-width:640px){.page-hero{background-image:linear-gradient(rgba(238,236,225,.87),rgba(238,236,225,.87)),url("./assets/banner.png");background-position:30% center}}
-.page-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:6%;align-items:center;min-height:520px;padding:82px 8.5%;background:var(--green);color:#f5f1e5}
+.page-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:6%;align-items:center;min-height:520px;padding:82px 8.5%;background:var(--green);color:#f5f1e5;position:relative;overflow:hidden}
 .page-hero-copy{position:relative;z-index:2;max-width:590px}
 .page-hero .eyebrow{color:#FAFF00}
 .page-hero h1{color:#f8f4e8;font-size:clamp(48px,5.6vw,76px);margin:24px 0}
 .page-hero h1 em{color:#FAFF00}
 .page-hero-copy>p{max-width:500px;color:#f5f1e5;font-size:16px;line-height:1.9}
-.page-hero-visual{height:clamp(300px,36vw,450px);position:relative;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.page-hero-visual{height:clamp(300px,36vw,450px);position:relative;z-index:2;display:flex;align-items:center;justify-content:center;perspective:1000px}
 .page-hero-visual img{width:100%;height:100%;object-fit:cover;border:9px solid rgba(255,255,255,.12);border-radius:48% 48% 18px 18px;box-shadow:0 25px 70px rgba(0,0,0,.3);transform:rotate(2deg)}
 .page-hero-sticker{position:absolute;right:-3%;top:5%;width:108px;height:108px;border-radius:50%;background:#FAFF00;color:#C81E1E;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:8px;letter-spacing:.13em;transform:rotate(8deg);box-shadow:0 12px 30px rgba(0,0,0,.2)}
 .page-hero-sticker b{font-family:var(--serif);font-size:25px;line-height:1.1;letter-spacing:0}
@@ -216,3 +216,10 @@ img:not(.brand-logo):hover,.story-image:hover img,.about-feature-image:hover img
   .topline-location,.topline-email{grid-column:1/-1}
   .topline-social{align-self:flex-end;padding:0;border:0}
 }
+.christmas-snow{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.58;background-image:radial-gradient(circle,rgba(255,255,255,.95) 1.4px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.78) 1px,transparent 1.8px),radial-gradient(circle,rgba(250,255,0,.78) 1px,transparent 2px);background-size:95px 95px,160px 160px,230px 230px;background-position:0 0,40px 60px,80px 120px;animation:home-christmas-snowfall 13s linear infinite}
+@keyframes home-christmas-snowfall{to{background-position:0 760px,40px 900px,80px 1100px}}
+.round-arrow{width:46px;height:46px;flex:0 0 46px;margin-top:20px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(250,255,0,.65);border-radius:50%;background:#FAFF00;color:var(--green);box-shadow:0 6px 18px rgba(0,0,0,.14);transition:transform .22s ease,background-color .22s ease,color .22s ease,box-shadow .22s ease}
+.round-arrow svg{width:19px;height:19px;transition:transform .22s ease}
+.round-arrow:hover{transform:translateY(-2px);background:#F5B800;color:#C81E1E;box-shadow:0 9px 22px rgba(0,0,0,.2)}
+.round-arrow:hover svg{transform:translate(2px,-2px)}
+.round-arrow:focus-visible{outline:2px solid #fff;outline-offset:3px}

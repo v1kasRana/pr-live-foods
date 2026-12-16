@@ -173,8 +173,9 @@ function Home() {
   }, []);
   const favourites = ["Samosa", "Cholle Kulche", "Pav Bhaji", "Lassi"];
   return <main ref={ref}>
-    <section className="hero">
+    <section className="hero hero-christmas">
       <div className="hero-grain"/>
+      <div className="christmas-snow" aria-hidden="true"/>
       <div className="hero-copy">
         <span className="eyebrow eyebrow-light"><i/> GOOD FOOD, GOOD MOOD</span>
         <h1>A little taste<br/>of <em>happiness.</em></h1>
@@ -218,6 +219,7 @@ function Home() {
 
 function PageHero({ eyebrow, title, text, image, imageAlt }) {
   return <section className="page-hero">
+    <div className="christmas-snow" aria-hidden="true"/>
     <div className="page-hero-copy"><span className="eyebrow"><i/>{eyebrow}</span><h1>{title}</h1>{text && <p>{text}</p>}</div>
     <div className="page-hero-visual"><img src={image} alt={imageAlt}/><span className="page-hero-sticker">MADE WITH <b>LOVE</b> AND FLAVOUR</span></div>
   </section>;
