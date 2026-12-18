@@ -32,6 +32,7 @@
 :root{font-size:16px}
 body{font-size:16px;line-height:1.6}
 .topline{min-height:40px;height:auto;padding-top:8px;padding-bottom:8px;font-size:12px}
+.page-loading{min-height:60vh;display:grid;place-items:center;color:var(--muted);font-size:14px}
 .header{background:rgba(246,244,236,.76);border-bottom:1px solid rgba(200,30,30,.16);backdrop-filter:blur(20px) saturate(1.25);-webkit-backdrop-filter:blur(20px) saturate(1.25)}
 .nav>a:not(.nav-cta){font-size:14px}
 .nav-cta{font-size:13px;background:rgba(200,30,30,.9);border:1px solid rgba(255,255,255,.28);box-shadow:0 8px 24px rgba(80,10,10,.16);backdrop-filter:blur(12px)}

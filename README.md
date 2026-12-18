@@ -18,7 +18,9 @@ npm run preview
 
 ## Included
 - React + Vite single-page app with Home, Our Story, Menu and Contact routes.
-- GSAP + ScrollTrigger reveal animations and a Lenis smooth-scroll experience.
+- Our Story, Menu and Contact pages are code-split and loaded when first visited.
+- Shared layout keeps the header and footer consistent across routes.
+- GSAP + ScrollTrigger reveal animations and Lenis smooth scrolling on the Home page.
 - CSS 3D flip cards (hover/focus on desktop; tap/focus support on touch devices).
 - Responsive mobile navigation and layouts.
 - Existing menu categories and item names transcribed from https://www.prlivefoods.com/menu-card.html.
